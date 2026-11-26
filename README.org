@@ -42,6 +42,9 @@ TODO estimate empirical complexity with atime.
 
 [[file:figure-monotone-iterations.R]] analyzes those data, comparing iteration counts.
 
+[[file:figure-monotone-iterations-pred.png]]
+
+- we see similar performance in time and memory.
 - same number of total iterations between algos.
 - but the iterations happen at different data points.
 - [[file:figure-monotone-iterations-per-row-100-158.csv]] shows two example runs, N=100 and 158.

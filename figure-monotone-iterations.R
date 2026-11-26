@@ -4,7 +4,16 @@ ares$measurements[, expr.name := prefix]
 plot(ares)
 aref <- atime::references_best(ares)
 apred <- predict(aref, seconds=0.01, kilobytes=1e4, iterations=1e4)
-plot(apred)
+
+png("figure-monotone-iterations-pred.png", width=5, height=5, units="in", res=200)
+blank.dt <- rowwiseDT(
+  unit=, y=,
+  "kilobytes", 1e5,
+  "seconds", 0.1)
+plot(apred)+geom_blank(aes(
+  x=1,y),
+  data=blank.dt)
+dev.off()
 
 (it.compare <- dcast(ares$measurements[
 , data.table(iterations=it_list[[1]])[, data.i := .I]
