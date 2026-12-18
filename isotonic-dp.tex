@@ -9,7 +9,7 @@
 \begin{document}
 
 \author{Toby Hocking}
-
+\date{Aug 2026}
 \title{Linear time functional dynamic programming for un-regularized isotonic regression}
 
 \maketitle
@@ -35,7 +35,7 @@ The weighted isotonic regression problem is
     \label{eq:isotonic-problem}
 \hat C_n &= & \min_{x_1,\, \dots,\, x_{n}}  \sum_{i=1}^n w_i(x_i-y_i)^2 \text{ subject to } \forall i\in\{2, \dots, n\},\, x_{i-1} \leq x_{i}.
 \end{eqnarray}
-The $\hat C_n\in R$ is the optimal cost, including all $n$ data points.
+The $\hat C_n\in \mathbb R$ is the optimal cost, including all $n$ data points.
 
 \section{Algorithms}
 
@@ -57,7 +57,7 @@ Functional representation means that the equations above use optimal cost functi
 Whereas previous functional dynamic programming algorithms have used either a linked list or binary tree data structure, the proposed algorithm uses arrays, which is a much simpler design that is only possible because of the problem structure.
 We will show that $C_i(x)$ is a convex function, defined in terms of pieces, each piece corresponding to a cluster of data with the same mean, and the min is always on the last piece (TODO examples and proof).
 
-Each iteration $i\in\{1,\dots,n-1\}$ of dynamic programming computes $F_{i+1}$, a cost function with $K_i+1\in\{1,\dots,i+1\}$ pieces.
+Each iteration $i\in\{1,\dots,n-1\}$ of dynamic programming computes $F_{i+1}$, a cost function with $K_i+1\in\{2,\dots,i+1\}$ pieces.
 Let $M_{i,0}=-\infty < M_{i,1} < \cdots < M_{i, K_i} < M_{i, K_i+1}=\infty$ be bounds on the function pieces, at iteration $i$ of the dynamic programming algorithm.
 Let $f_{i,k}$ be the quadratic function piece $k$ at iteration $i$.
 Then we have
