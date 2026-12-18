@@ -36,6 +36,16 @@ TODO estimate empirical complexity with atime.
 - https://arxiv.org/html/2607.12629v1#bib.bib11
 - https://www.inf.fu-berlin.de/lehre/WS12/HA/isotonicregression.pdf
 
+** 18 déc 2026
+
+[[file:figure-atime-directlabels-weights-data.R]] makes [[file:figure-atime-directlabels-weights-data.rds]]
+
+[[file:figure-atime-directlabels-weights.R]] makes
+
+[[file:figure-atime-directlabels-weights.png]]
+
+[[file:figure-atime-directlabels-weights-ref.png]]
+
 ** 26 nov 2026
 
 [[file:figure-monotone-iterations-data.R]] times monotone and isoreg dp algos from legacy.c in monotone.iterations package, saving result to [[file:figure-monotone-iterations-data.rds]]
