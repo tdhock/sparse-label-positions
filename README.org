@@ -46,6 +46,14 @@ TODO estimate empirical complexity with atime.
 
 [[file:figure-atime-directlabels-weights-ref.png]]
 
+[[file:figure-atime-directlabels-legacy-data.R]] makes [[file:figure-atime-directlabels-legacy-data.rds]]
+
+[[file:figure-atime-directlabels-legacy.R]] makes
+
+[[file:figure-atime-directlabels-legacy.png]]
+
+[[file:figure-atime-directlabels-legacy-pred.png]]
+
 ** 26 nov 2026
 
 [[file:figure-monotone-iterations-data.R]] times monotone and isoreg dp algos from legacy.c in monotone.iterations package, saving result to [[file:figure-monotone-iterations-data.rds]]
