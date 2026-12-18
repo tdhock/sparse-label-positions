@@ -54,6 +54,11 @@ TODO estimate empirical complexity with atime.
 
 [[file:figure-atime-directlabels-legacy-pred.png]]
 
+We see above that
+
+- the .C interface is about 2x faster than the Rcpp interface, for the algo with weights.
+- the algo without weights is about 3x faster than the algo with weights (both Rcpp interfaces).
+
 ** 26 nov 2026
 
 [[file:figure-monotone-iterations-data.R]] times monotone and isoreg dp algos from legacy.c in monotone.iterations package, saving result to [[file:figure-monotone-iterations-data.rds]]
